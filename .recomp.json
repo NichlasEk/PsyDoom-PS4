@@ -1,0 +1,25 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Doom",
+  "system": "PS1",
+  "type": "port",
+  "project": "PsyDoom-PS4",
+  "status": "released",
+  "targets": [
+    "PS4"
+  ],
+  "maintainers": [
+    {
+      "name": "NichlasEk",
+      "link": "https://github.com/NichlasEk"
+    }
+  ],
+  "notes": "Use a supported PlayStation disc image with its CUE and all referenced BIN files.",
+  "links": [
+    {
+      "label": "Releases",
+      "url": "https://github.com/NichlasEk/PsyDoom-PS4/releases"
+    }
+  ],
+  "toolchain": "PsyDoom"
+}
